@@ -1,0 +1,1 @@
+Unless otherwise specified, the material on this wiki is subject to the CC-BY-SA 4.0
