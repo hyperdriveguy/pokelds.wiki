@@ -7,11 +7,13 @@ Story Events usually comprise of one or more of the following:
 * XY triggers, which execute scripts when walking on them  
 
 There are two lists here:  
-* A "human readable" list that is focused on __Plot Development__
-* A list of event flags, items, and triggers targeted toward __Engine Implementation__
+* A comprehensive, "human readable" list that is focused on __Plot Development__
+* A list of event flags, items, and triggers targeted toward __Engine Implementation__  
 _Notes for each event are in italics_
 
 ## Plot Development - In Order of Occurance of Events
 * Recieve PokeGear from Mom
-* Recieve First Pokemon from Bishop/Professor
-* 
+* Recieve first Pokemon from Bishop/Professor
+* Go on errand to retrieve Papers from the Ward Clerk  
+_This errand needs to be more difficult or completely changed._
+__This is currently all we have. Help by making a contribution!__
