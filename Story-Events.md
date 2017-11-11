@@ -15,5 +15,6 @@ _Notes for each event are in italics_
 * Recieve PokeGear from Mom
 * Recieve first Pokemon from Bishop/Professor
 * Go on errand to retrieve Papers from the Ward Clerk  
-_This errand needs to be more difficult or completely changed._
+_This errand needs to be more difficult or completely changed._  
+
 __This is currently all we have. Help by making a contribution!__
