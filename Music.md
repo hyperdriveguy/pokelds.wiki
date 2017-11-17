@@ -5,27 +5,41 @@ The music in Pokemon LDS can be divided into three categories:
 * Music from Pokemon Gold, Silver, and Crystal (Not in this list)
 * Original Compositions (including medleys and music specifically written for Pokemon LDS)  
 
-Improvements are always welcome!
+Improvements to the Completed pieces of music are welcome, and will be accepted
+despite the development pause.
 
-## Completed and Partially Completed Music
+## Completed Music
 
-### Music from the LDS Hymnbook
+#### Music from the LDS Hymnbook
 * Love at Home
 * Reedemer of Israel
 
-### Music from the Children's Song Book
+#### Music from the Children's Song Book
 * Book of Mormon Stories
+
+#### Music from LDS themed movies
+_None_
+
+#### Original Compositions
+_None_
+
+## Partially Completed Music
+
+#### Music from the LDS Hymnbook
+_None_
+
+#### Music from the Children's Song Book
 * I Hope They Call Me On a Mission
 
-### Music from LDS themed movies
+#### Music from LDS themed movies
 _None_
 
-### Original Compositions
+#### Original Compositions
 _None_
 
-## Incomplete Music and Requests
+## Music Requests
 
-### Music from the LDS Hymnbook
+#### Music from the LDS Hymnbook
 * Called to Serve
 * High on a Mountaintop
 * True to the Faith
@@ -33,15 +47,12 @@ _None_
 * For the Strength of the Hills
 * How Firm a Foundation
 
-### Music from the Children's Song Book
+#### Music from the Children's Song Book
 * I Love to See the Temple
 
-### Music from LDS themed movies
+#### Music from LDS themed movies
 * Humble Way _From Saturday's Warrior_
 * Zero Population _From Saturday's Warrior_
 
-### Original Compositions
+#### Original Compositions
 _None_
-
-
-
